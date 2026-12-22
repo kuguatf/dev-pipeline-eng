@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local pipeline runtime (do not commit)
+docs/pipeline/
+docs/pipeline.bak-*/
+docs/pipeline.old-*/
